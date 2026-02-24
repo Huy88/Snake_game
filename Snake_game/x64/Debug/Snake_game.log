@@ -1,0 +1,4 @@
+﻿  Practice.cpp
+D:\C++\Snake_game\Snake_game\Practice.cpp(41,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+D:\C++\Snake_game\Snake_game\Practice.cpp(46,7): warning C4551: function call missing argument list
+D:\C++\Snake_game\Snake_game\Practice.cpp(82,3): error C3861: 'sleep': identifier not found
